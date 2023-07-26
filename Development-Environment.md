@@ -1,4 +1,4 @@
-## GitHub Codespaces
+# GitHub Codespaces
 We use GitHub Codespaces during our weekly hack nights as a collaborative development tool.  To set up a Codespace, you must have write access to the repository.
 1. From the GitHub project page, click on the green Code button -> Codespaces -> Create codespace...
 2. Once the Codespace has been created, click on Extensions in the left toolbar and install the Live Share extension
