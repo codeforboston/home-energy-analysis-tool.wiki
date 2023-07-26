@@ -1,12 +1,14 @@
 # Glossary
 * billing period: For a given bill that a homeowner is charged for their heating usage, the billing period is the time range (defined by a start date and an end date) for which they are being billed. On the HEAT app, users will upload their heating usage data for multiple billing periods.
 * BTU: British Thermal Units - a common measuring unit for heat
-* UA: also known as the heat transfer coefficient, UA is a measurement of how quickly a home loses heat
-* Balance point: the outside temperature above which no heating is required for a given home to maintain its desired interior temperature. By definition, the balance point is less than or equal to the thermostat set point.
-* Thermostat set point: the average interior temperature that is desired by the homeowner, that they program their thermostat to
-* Heating Degree-Days (HDD): For a single day, HDD refers to the number of degrees between the outside temperature and the balance point (when the outside temperature is colder than the balance point - if outside temp is >= balance point, no heating is required and HDD = 0). More HDD = more energy required to heat the home. For a multi-day time period, the total HDD is the sum of the single-day HDDs. every day where the outside temperature is below the balance point temperature requires active heating. HDD refers to the sum of these temperature differences within the time period. 
-* Average heat load: the amount of energy that a home needs to be added from a heating system in order to maintain a desired temperature on an average day
-* Max heat load: the amount of energy that a home needs to be added from a heating system in order to maintain a desired temperature on a really cold day (the design temperature)
+* UA: also known as the whole-home heat transfer rate, UA is a measurement of how quickly a home loses heat (units are BTU per hour per degree F)
+* Thermostat set point: the average interior temperature that is desired by the homeowner - what they program their thermostat to
+* Balance point: the outside temperature above which no heating is required for a given home to maintain its thermostat set point. By definition, the balance point is less than or equal to the thermostat set point.
+* Heating Degree-Days (HDD): For a single day, HDD refers to the number of degrees between the average outside temperature and the balance point. HDD is non-zero only when the outside temperature is colder than the balance point - if the outside temp is >= balance point, no heating is required, which by definition means HDD = 0. For a multi-day time period, the total HDD is the sum of the single-day HDDs. 
+* Average heat load: the amount of energy that a heating system needs to produce in order to maintain a desired thermostat set point within a given home on an average day
+* Max heat load: the amount of energy that a heating system needs to produce in order to maintain the design set point within a given home when the outside temperature is the design temperature
+* Design set point: a standard internal temperature / thermostat set point - different from the preferred set point of an individual homeowner
+* Design temperature: an outside temperature that represents one of the coldest days of the year for the given location of a home. Heating systems are designed to this standard to ensure that they're powerful enough to handle some of the worst cold, not just the average cold
 
 # Rules Engine Steps
 1) Read in the billing periods data and categorize them by season. 
