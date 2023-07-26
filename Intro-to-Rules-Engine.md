@@ -7,6 +7,7 @@ Glossary:
 * Average heat load: the amount of energy that a home needs to be added from a heating system in order to maintain a desired temperature on an average day
 * Max heat load: the amount of energy that a home needs to be added from a heating system in order to maintain a desired temperature on a really cold day (the design temperature)
 
+Rules Engine steps:
 
 1) Read in the billing periods data and categorize them by season. 
 2) Calculate the average daily non-heating usage (if fuel type is gas, this is the average daily summer-month usage. Otherwise, it's 0)
