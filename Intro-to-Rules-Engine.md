@@ -1,4 +1,4 @@
-Glossary:
+# Glossary
 * billing period: For a given bill that a homeowner is charged for their heating usage, the billing period is the time range (defined by a start date and an end date) for which they are being billed. On the HEAT app, users will upload their heating usage data for multiple billing periods.
 * BTU: British Thermal Units - a common measuring unit for heat
 * UA: also known as the heat transfer coefficient, UA is a measurement of how quickly a home loses heat
@@ -8,8 +8,7 @@ Glossary:
 * Average heat load: the amount of energy that a home needs to be added from a heating system in order to maintain a desired temperature on an average day
 * Max heat load: the amount of energy that a home needs to be added from a heating system in order to maintain a desired temperature on a really cold day (the design temperature)
 
-Rules Engine steps:
-
+# Rules Engine Steps
 1) Read in the billing periods data and categorize them by season. 
 2) Calculate the average daily non-heating usage (if fuel type is gas, this is the average daily summer-month usage. Otherwise, it's 0)
 3) Calculate the average daily heating usage (average daily total usage in winter months minus average daily non-heating usage)
