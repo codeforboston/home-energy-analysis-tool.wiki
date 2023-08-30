@@ -18,3 +18,16 @@
 5) Calculate average indoor temp: ((24 - setback hrs per day) * tstat setting + setback hrs per day * setback temp)/24
 6) Calculate avg heat load: (design set point - (avg indoor temp - balance point) - design temp) * UA
 7) Calculate max heat load: (design set point - design temp) * UA
+
+
+## Frontend-Rules Engine Questions
+- What is needed to unblock Weather API usage: if we use DegreeDays.net, we can send postcodes. 
+    - Relying on Postcodes might make the weather data less cachable. We might want to do our own geocoding in that case and point-in-polygon to the weather stations.
+    - Cache weather data in localstorage or remix backend sql database and [cache](https://github.com/epicweb-dev/epic-stack/blob/main/docs/caching.md).
+- What method or functions should be called for the API?
+
+## Frontend-Pyodide Questions
+- How to manage the state of loading and errors of Pyodide (useFetcher?, router's [useActionData](https://remix.run/docs/en/main/hooks/use-action-data), useLoaderData)
+- How to retain the pyodide globals between react re-renders and 
+    - Not for now: maybe page refreshes (in Remix backend server?).
+- Not for now: caching Pyodide WASM Module and NumPy so it doesn't re-download.
