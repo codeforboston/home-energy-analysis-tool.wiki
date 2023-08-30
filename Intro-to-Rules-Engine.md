@@ -26,9 +26,3 @@
     - Cache weather data in localstorage or remix backend sql database and [cache](https://github.com/epicweb-dev/epic-stack/blob/main/docs/caching.md).
 - What method or functions should be called for the API?
 - Test reference: https://github.com/codeforboston/home-energy-analysis-tool/blob/main/rules-engine/tests/rules_engine/test_engine.py#L48-L57
-
-## Frontend-Pyodide Questions
-- How to manage the state of loading and errors of Pyodide (useFetcher?, router's [useActionData](https://remix.run/docs/en/main/hooks/use-action-data), useLoaderData)
-- How to retain the pyodide globals between react re-renders and 
-    - Not for now: maybe page refreshes (in Remix backend server?).
-- Not for now: caching Pyodide WASM Module and NumPy so it doesn't re-download.
