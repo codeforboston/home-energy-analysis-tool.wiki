@@ -6,7 +6,8 @@ declare global {
     interface Window { pydd: any; }
 }
 
-window.pydd = window.pydd || {};
+(add below after pyodide await in root.tsx)
+window.pydd = window.pyodide || {};
 ```
 
 2023 Aug 30
