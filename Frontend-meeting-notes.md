@@ -1,3 +1,14 @@
+2023 Sept 5
+
+How to add Pyodide to the window for experimentation:
+```
+declare global {
+    interface Window { pydd: any; }
+}
+
+window.pydd = window.pydd || {};
+```
+
 2023 Aug 30
 ## Frontend-Pyodide Questions
 - How to manage the state of loading and errors of Pyodide (useFetcher?, router's [useActionData](https://remix.run/docs/en/main/hooks/use-action-data), useLoaderData)
